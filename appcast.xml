@@ -3,6 +3,15 @@
   <channel>
     <title>Snapstudio</title>
     <item>
+      <title>Brezza 1.6</title>
+      <pubDate>Tue, 08 Dec 2026 18:47:58 +0000</pubDate>
+      <sparkle:version>149</sparkle:version>
+      <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Snapstudio is now Brezza, with a new name, icon and colors. New: trim GIF recordings and reopen them from the Library, a Spotlight tool with its own timeline lane, per-tool annotation styles, a Hide desktop icons switch, steadier computer audio, audio interfaces with more than two inputs, more camera layouts, and V to turn timeline effects off. Capture Text now takes a single line. The capture overlay appears much faster on large displays. New projects end in .brezza and save to Movies/Brezza; older projects still open.</p>]]></description>
+      <enclosure url="https://github.com/brilliantworkarounds/snapstudio-releases/releases/download/v1.6/Brezza-1.6.zip" type="application/octet-stream" sparkle:edSignature="VHNsZ/E+vfms58kOgcnZYV7etNVnPbSa7Wzkf840VxqgCGxlBjIiu7Xkrqw87Ea20B0EJJNpR735FzeLrbrxAA==" length="7182126" />
+    </item>
+    <item>
       <title>Snapstudio 1.5</title>
       <pubDate>Tue, 10 Nov 2026 19:34:55 +0000</pubDate>
       <sparkle:version>84</sparkle:version>
