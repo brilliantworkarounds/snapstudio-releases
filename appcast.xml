@@ -3,6 +3,15 @@
   <channel>
     <title>Snapstudio</title>
     <item>
+      <title>Brezza 1.7</title>
+      <pubDate>Fri, 11 Dec 2026 00:26:49 +0000</pubDate>
+      <sparkle:version>157</sparkle:version>
+      <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>A new Guide for beginners. It starts with the Brezza menu in the menu bar, shows real pictures of every tool and settings panel, and opens any picture bigger when you click it.</p>]]></description>
+      <enclosure url="https://github.com/brilliantworkarounds/snapstudio-releases/releases/download/v1.7/Brezza-1.7.zip" type="application/octet-stream" sparkle:edSignature="mS0Rw2OrO493GEDvJlY00v24v5Y/taVdDEuix2VmGutbQHYfpvzmQNWj7Me+UADzK4xmFAaS19hcK4rdyAQcDw==" length="7571724" />
+    </item>
+    <item>
       <title>Brezza 1.6</title>
       <pubDate>Tue, 08 Dec 2026 18:56:08 +0000</pubDate>
       <sparkle:version>152</sparkle:version>
